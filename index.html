@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>FinTrack</title>
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SECTION 1: SIDEBAR -->
+        <aside class="sidebar">
+            <h2 class="logo">FinTrack</h2>
+
+            <nav>
+                <a href="#overview">Overview</a>
+                <a href="#transactions">Transactions</a>
+                <a href="#budgets">Budgets</a>
+                <a href="#savings">Savings</a>
+                <a href="#currencies">Currencies</a>
+            </nav>
+        </aside>
+
+        <!-- MAIN DASHBOARD -->
+        <main id="overview">
+
+            <header class="page-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back. Here's your financial overview.</p>
+                </div>
+            </header>
+
+            <!-- SECTION 2: ACCOUNT SUMMARY -->
+            <section class="account-summary">
+
+                <div class="summary-card balance">
+                    <h2>Total Balance</h2>
+                    <p class="amount" id="total-balance">£0.00</p>
+                    <p class="card-note">Your current balance</p>
+                </div>
+
+                <div class="summary-card income">
+                    <h2>Income</h2>
+                    <p class="amount" id="total-income">£0.00</p>
+                    <p class="card-note">This month</p>
+                </div>
+
+                <div class="summary-card expenses">
+                    <h2>Expenses</h2>
+                    <p class="amount" id="total-expenses">£0.00</p>
+                    <p class="card-note">This month</p>
+                </div>
+
+            </section>
+
+            <!-- SECTION 3: RECENT TRANSACTIONS -->
+            <section class="transactions" id="transactions">
+
+                <div class="section-heading">
+                    <h2>Recent Transactions</h2>
+                    <a href="#transactions">View all</a>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-info">
+                        <h3>Part-time job</h3>
+                        <p>18 November 2026 · Income</p>
+                    </div>
+                    <p class="positive">+£190.00</p>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-info">
+                        <h3>Groceries</h3>
+                        <p>17 November 2026 · Shopping</p>
+                    </div>
+                    <p class="negative">-£32.50</p>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-info">
+                        <h3>Gym membership</h3>
+                        <p>16 November 2026 · Fitness</p>
+                    </div>
+                    <p class="negative">-£25.00</p>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-info">
+                        <h3>Sold old headphones</h3>
+                        <p>15 November 2026 · Income</p>
+                    </div>
+                    <p class="positive">+£45.00</p>
+                </div>
+
+            </section>
+
+            <!-- SECTION 4: BUDGET AND SAVINGS -->
+            <section class="dashboard-bottom">
+
+                <div class="budget-card" id="budgets">
+                    <h2>Monthly Budget</h2>
+                    <p class="card-description">
+                        Your monthly spending limit
+                    </p>
+
+                    <h3>£750 <span>/ £1,000</span></h3>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <p class="progress-description">
+                        75% of your monthly budget used
+                    </p>
+                </div>
+
+                <div class="savings-card" id="savings">
+                    <h2>Savings Goal</h2>
+                    <p class="card-description">
+                        Your current savings progress
+                    </p>
+
+                    <h3>£1,200 <span>/ £2,000</span></h3>
+
+                    <div class="progress-bar">
+                        <div class="savings-fill"></div>
+                    </div>
+
+                    <p class="progress-description">
+                        60% of your savings goal reached
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+    
+<script src="app.js"></script>
+</body>
+</html>
